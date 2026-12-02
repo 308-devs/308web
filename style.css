@@ -1,3 +1,33 @@
+@namespace h url("http://www.w3.org/1999/xhtml");
+about {
+    background-color: rgb(188, 255, 188);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+name {
+    font-size: 35px;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+details {
+    font-size: 18px;
+    color: rgb(166, 0, 255);
+    text-decoration: none;
+}
+
+hobby, movie, music {
+    padding-top: 25px;
+    display : block;
+}
+h|a {
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
 body {
     background-color: rgb(188, 255, 188);
     font-family: Arial, sans-serif;
