@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+
+<about xmlns:h="http://www.w3.org/1999/xhtml">
+  <name>Theeradej Namwantha</name>
+  <details>
+    <hobby>Hobby : Playing games</hobby>
+    <movie>Movie : <h:a href="https://www.imdb.com/title/tt0948470/">The Amazing Spider-Man</h:a></movie>
+    <music>Music : <h:a href="https://youtu.be/5O4VYKzpQNQ?si=48Fn8yBOqpd00vvg">Supernova By WIM</h:a></music>
+  </details>
+</about>
