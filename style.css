@@ -22,16 +22,26 @@ hobby, movie, music {
     padding-top: 25px;
     display : block;
 }
+back {
+    padding-top: 25px;
+    font-size: 25px;
+    color: red;
+    text-decoration: none;
+    display : block;
+}
+next {
+    padding-top: 25px;
+    font-size: 25px;
+    color: red;
+    text-decoration: none;
+    display : block;
+}
 h|a {
     color: blue;
     text-decoration: underline;
     cursor: pointer;
 }
-back {
-    font-size: 25px;
-    color: red;
-    text-decoration: none;
-}
+
 body {
     background-color: rgb(188, 255, 188);
     font-family: Arial, sans-serif;
